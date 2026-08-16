@@ -75,7 +75,7 @@ python scripts/06_hybrid_search.py
 причину зависання я не перевіряв, але було схоже, що Mac одночасно вперся
 в обмеження пам'яті й повністю завантажив процесор.
 
-Цікавий момент: у Mac на Apple Silicon 8 GB — це unified memory, тобто не
+Цікавий момент: у Mac на Apple Silicon 8 GB - це unified memory, тобто не
 окремі 8 GB для процесора і ще стільки ж для GPU. Цією самою пам'яттю
 користуються macOS, Python, модель і MPS. Тому великий batch тут відчутно
 болючіший, ніж може здатися лише за цифрою «8 GB».
@@ -98,7 +98,7 @@ python scripts/06_hybrid_search.py
 
 ## 1.1. Підготовка arXiv
 
-Початковий файл — великий JSONL snapshot arXiv. Із кожної коректної статті
+Початковий файл - великий JSONL snapshot arXiv. Із кожної коректної статті
 я залишив `id`, `title`, `abstract`, `authors`, рік першої версії та першу
 категорію. Порожні заголовки й анотації відкинув, пробіли нормалізував, а
 після збереження окремо перевірив унікальність ID.
@@ -123,8 +123,8 @@ snapshot майже хронологічний, тому така вибірка
 
 Топ категорій: cs.CV=499, hep-ph=495, cs.LG=470,
 quant-ph=428, hep-th=391, astro-ph=293, cs.CL=290.
-Діапазон років: 1991–2026.
-Статей cs.LG за 2022–2026 роки: 326.
+Діапазон років: 1991-2026.
+Статей cs.LG за 2022-2026 роки: 326.
 Збережено в data/arxiv_subset.parquet
 ```
 
@@ -132,7 +132,7 @@ quant-ph=428, hep-th=391, astro-ph=293, cs.CL=290.
 
 ## 1.2. Вибір векторної бази
 
-Я порівнював Pinecone, Qdrant і Chroma. Pinecone — закрита керована
+Я порівнював Pinecone, Qdrant і Chroma. Pinecone - закрита керована
 платформа: інфраструктурою, serverless storage і масштабуванням займається
 провайдер, а я працюю через API. Для цього завдання це було зручно, бо мені
 не довелося піднімати окремий сервер і налаштовувати кластер. У production
@@ -154,13 +154,13 @@ Chroma здалася мені найпростішою для локально�
 RAG-проєкту: вона також має ліцензію Apache 2.0, швидко запускається
 локально і має Chroma Cloud. Для великого навантаження я б спочатку зробив
 окремий benchmark, бо локальна embedded-конфігурація і production
-deployment — це не одне й те саме
+deployment - це не одне й те саме
 ([Chroma overview](https://docs.trychroma.com/docs/overview/introduction),
 [Chroma Cloud](https://docs.trychroma.com/cloud)).
 
-Мій вибір для цієї роботи — Pinecone, бо він дав готовий serverless index
+Мій вибір для цієї роботи - Pinecone, бо він дав готовий serverless index
 без окремого адміністрування. Для self-hosted системи я б обрав Qdrant, а
-для найшвидшого локального експерименту — Chroma.
+для найшвидшого локального експерименту - Chroma.
 
 ## 1.3. Вибір моделі та метрики
 
@@ -218,7 +218,7 @@ Pooling: CLS; normalize_embeddings=True
 
 Ще один результат, якого я спочатку не очікував: 63 із 10 000 документів
 перевищили ліміт моделі. Загалом після 512-го wordpiece token було відкинуто
-3 771 токен. Самі дані не зникли — повні abstracts залишилися в parquet,
+3 771 токен. Самі дані не зникли - повні abstracts залишилися в parquet,
 але paper-level embedding уже не бачить їхній кінець. Саме тому chunking у
 наступній частині має практичний сенс, а не є просто додатковою вправою.
 
@@ -238,7 +238,7 @@ Pooling: CLS; normalize_embeddings=True
 
 Після L2-нормалізації `||x|| = ||y|| = 1`, тому знаменник дорівнює 1 і
 `cos(x,y) = x·y`. Тобто однаковий порядок cosine і dot product у моєму
-тесті — не випадковість, а наслідок нормалізації (за винятком ties і
+тесті - не випадковість, а наслідок нормалізації (за винятком ties і
 похибок float).
 
 # Частина 2. Pinecone та метадані
@@ -249,7 +249,7 @@ Pooling: CLS; normalize_embeddings=True
 формат `paper_<row>`.
 
 У metadata я поклав `arxiv_id`, `title`, `abstract`, `authors`, `year` і
-`category`. Abstract скоротив до 500 символів, authors — до 200. Повний
+`category`. Abstract скоротив до 500 символів, authors - до 200. Повний
 текст дублювати в Pinecone не бачив сенсу: він уже є в parquet і дістається
 за `arxiv_id`, а metadata одного запису має загальний ліміт
 40 KB ([Pinecone limits](https://docs.pinecone.io/reference/api/database-limits)).
@@ -349,7 +349,7 @@ vision-language моделями та взаємодією людини з кл�
 п'ятьма документами. Я не сприймаю це як гарантію для будь-якого набору:
 Pinecone використовує ANN, а локально я порівнював усі 10 000 векторів.
 
-**Чи збігаються cosine і dot product?** У моєму тесті — так. Після
+**Чи збігаються cosine і dot product?** У моєму тесті - так. Після
 нормалізації вектори документів і запиту мають одиничну норму, тому ці дві
 метрики математично дають той самий порядок. Скрипт додатково друкує ID та
 `max|cosine-dot|`.
@@ -377,7 +377,7 @@ product уже залежав би ще й від довжини вектора.
 # Частина 4. Chunking
 
 Для експерименту я взяв 30 найдовших abstracts. У моїй вибірці це тексти
-довжиною 301–365 слів. Налаштування fixed-size:
+довжиною 301-365 слів. Налаштування fixed-size:
 `chunk_size=150`, `overlap=30`, отже `stride=120`. Sentence-aware стратегія
 спочатку шукає межі речень і пакує їх до максимуму 150 слів. Якщо одне
 речення саме по собі довше, його все одно доводиться розділити.
@@ -389,7 +389,7 @@ upsert обидва Pinecone indices також показали по 90 век�
 | Query | Fixed-size top-1 | Score | Sentence-aware top-1 | Score |
 |---|---|---:|---|---:|
 | neural network architectures for image recognition | AffWild Net and Aff-Wild Database, chunk 1 | 0.899744 | AffWild Net and Aff-Wild Database, chunk 1 | 0.896745 |
-| quantum field theory and particle interactions | ROOT — A C++ Framework..., chunk 0 | 0.862582 | ROOT — A C++ Framework..., chunk 0 | 0.863871 |
+| quantum field theory and particle interactions | ROOT - A C++ Framework..., chunk 0 | 0.862582 | ROOT - A C++ Framework..., chunk 0 | 0.863871 |
 | methods for optimizing reinforcement learning agents | AffWild Net and Aff-Wild Database, chunk 2 | 0.848759 | A Polynomial Algorithm for Some Relaxed Subset Sum Problems..., chunk 1 | 0.848766 |
 
 Перший запит дав логічні image/emotion/CNN результати. А от відповіді для
@@ -402,7 +402,7 @@ quantum field theory та reinforcement learning спочатку здалися
 sentence-aware: її частини легше читати, бо вони зазвичай збігаються з
 межами думки. Fixed-size простіший і дає передбачуваний розмір, але не
 бачить синтаксису. Наприклад, fixed chunk для AffWild починався з залежного
-від попереднього контексту `So, they introduce...`, а sentence-aware — з
+від попереднього контексту `So, they introduce...`, а sentence-aware - з
 повної тези `The purpose of this project...`. Водночас за top-1 score
 жодна стратегія не виграла всі три запити, тому я не роблю висновок лише
 за одним числом.
@@ -416,7 +416,7 @@ Induced by Gravitational Instabilities...* починався словом `init
 При цьому sentence-aware теж не ідеальний. Regex помилково сприйняв крапку
 в `Math. Program.` у статті `2402.15494` як кінець речення. Те саме може
 статися у формулах чи посиланнях. Тобто назва стратегії не означає, що вона
-справді «розуміє» речення — це лише краща евристика.
+справді «розуміє» речення - це лише краща евристика.
 
 **Як overlap впливає на результат?** Тут компроміс доволі зрозумілий.
 Більший overlap зменшує `stride`, створює більше векторів і повторів, тому
@@ -433,7 +433,7 @@ BM25 я побудував локально й використав однако
 і запитів. Основний варіант за умовою індексує `title + abstract`. Потім я
 окремо запустив `--include-authors`, щоб перевірити вплив авторів. Результат
 був дуже наочний: стаття LeCun піднялася в BM25 з 4-го на 1-ше місце. Тобто
-самої наявності поля в metadata недостатньо — BM25 шукає лише в тому тексті,
+самої наявності поля в metadata недостатньо - BM25 шукає лише в тому тексті,
 який я справді додав до його corpus.
 
 Vector search також повертає 10 кандидатів. Я не складав напряму BM25 score
@@ -463,7 +463,7 @@ LeCun він знайшов потрібну статтю за словами в
 авторів підняв її з 4-го на 1-ше місце. Векторний пошук краще зрозумів
 довге формулювання про емоції, але не був «магічно кращим»: для BERT базова
 модель несподівано повернула кілька робіт про reinforcement learning.
-Через це hybrid здався мені найпрактичнішим компромісом — він використовує
+Через це hybrid здався мені найпрактичнішим компромісом - він використовує
 сильні сторони обох списків, хоча теж не гарантує ідеальної видачі.
 
 **Чому в hybrid top-5 може з'явитися новий документ?** RRF працює не лише
@@ -479,7 +479,7 @@ Convolutional Autoencoder...*). Для перших двох запитів та
 винагороджує документи, які є в обох списках. Для BERT і LeCun top-5 ID не
 змінилися. Для запиту про емоції
 `k=1` дав `[paper_3068, paper_6271, paper_4303, paper_5315, paper_6442]`,
-а `k=60` — `[paper_3068, paper_6271, paper_4303, paper_3925,
+а `k=60` - `[paper_3068, paper_6271, paper_4303, paper_3925,
 paper_5315]`: згладжений варіант підняв `paper_3925`, який підтримали обидва
 методи.
 
@@ -501,7 +501,7 @@ emotions from text`. Але metadata сама по собі не допомаг�
 
 ## Вплив розміру chunk
 
-З chunking теж немає одного правильного числа. Частини на 10–15 слів часто
+З chunking теж немає одного правильного числа. Частини на 10-15 слів часто
 втрачають контекст, створюють дуже багато векторів і майже однакових hits.
 У 500+ словах, навпаки, можуть змішатися кілька тем, а все після 512
 wordpiece tokens SPECTER2 просто не побачить. Для цих коротких abstracts
@@ -515,7 +515,7 @@ wordpiece tokens SPECTER2 просто не побачить. Для цих ко
 Якби я створив euclidean index, змінилися б шкала та напрям score, але не
 сам точний порядок. Невеликі відмінності все одно можливі через різні ANN
 реалізації. Для ненормалізованих векторів ситуація вже інша: L2 враховує
-довжину, а cosine — ні.
+довжину, а cosine - ні.
 
 ## Pinecone Starter і 10 мільйонів статей
 
@@ -526,14 +526,14 @@ serverless indexes на project, 2 GB storage на organization, 100 namespaces
 Starter/Builder працював в AWS
 `us-east-1` ([актуальні limits](https://docs.pinecone.io/reference/api/database-limits)).
 Я справді створив усі три потрібні indices. Кожен має `dimension=768`,
-`metric=cosine` і статус `ready`; кількості — 10 000, 90 та 90 векторів.
+`metric=cosine` і статус `ready`; кількості - 10 000, 90 та 90 векторів.
 
 Для 10 млн статей лише сирі float32 embeddings зайняли б
 `10,000,000 × 768 × 4 = 30.72 GB`, без metadata, ANN structures, replicas
 та вихідного тексту. Тобто Starter тут точно не підходить. Я б розділив
 кодування між GPU workers, зберігав parquet в object storage, робив
 checkpoint та повторюваний bulk import, а ще заздалегідь рахував storage і
-вартість. Інший варіант — self-hosted Qdrant, але тоді команда сама
+вартість. Інший варіант - self-hosted Qdrant, але тоді команда сама
 відповідає за sharding, backup і стабільність.
 
 # Що я перевірив перед здачею
@@ -571,7 +571,7 @@ SPECTER2 у тому самому запиті пішов у бік reinforcemen
 
 # Джерела
 
-- [arXiv Dataset — Kaggle](https://www.kaggle.com/datasets/Cornell-University/arxiv)
+- [arXiv Dataset - Kaggle](https://www.kaggle.com/datasets/Cornell-University/arxiv)
 - [SPECTER2 base model card](https://huggingface.co/allenai/specter2_base)
 - [SPECTER2 repository](https://github.com/allenai/SPECTER2)
 - [all-MiniLM-L6-v2 model card](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2)
