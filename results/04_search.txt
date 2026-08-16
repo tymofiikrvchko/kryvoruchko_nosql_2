@@ -1,0 +1,115 @@
+Запит: teaching machines to recognize objects in pictures
+
+--- 3.1 Чистий семантичний пошук ---
+1. [cs.CV, 2021] Flexible Compositional Learning of Structured Visual Concepts
+   score=0.908140
+   Humans are highly efficient learners, with the ability to grasp the meaning of a new concept from just a few examples. Unlike popular computer vision systems, humans can flexibly leverage the compositional structure of…
+2. [cs.CV, 2024] Allowing humans to interactively guide machines where to look does not always improve human-AI team's classification accuracy
+   score=0.901221
+   Via thousands of papers in Explainable AI (XAI), attention maps \cite{vaswani2017attention} and feature importance maps \cite{bansal2020sam} have been established as a common means for finding how important each input f…
+3. [cs.LG, 2026] Can VLMs Reason Robustly? A Neuro-Symbolic Investigation
+   score=0.899617
+   Vision-Language Models (VLMs) have been applied to a wide range of reasoning tasks, yet it remains unclear whether they can reason robustly under distribution shifts. In this paper, we study covariate shifts in which th…
+4. [cs.CV, 2013] Neural perceptual model to global-local vision for recognition of the logical structure of administrative documents
+   score=0.898298
+   This paper gives the definition of Transparent Neural Network "TNN" for the simulation of the globallocal vision and its application to the segmentation of administrative document image. We have developed and have adapt…
+5. [cs.LG, 2025] Can machines think efficiently?
+   score=0.896771
+   The Turing Test is no longer adequate for distinguishing human and machine intelligence. With advanced artificial intelligence systems already passing the original Turing Test and contributing to serious ethical and env…
+
+Запит: reinforcement learning agents learning from rewards
+Фільтр A: year >= 2022, category = cs.LG
+
+--- 3.2A Recent reinforcement learning ---
+1. [cs.LG, 2023] Human-Inspired Framework to Accelerate Reinforcement Learning
+   score=0.953529
+   Reinforcement learning (RL) is crucial for data science decision-making but suffers from sample inefficiency, particularly in real-world scenarios with costly physical interactions. This paper introduces a novel human-i…
+2. [cs.LG, 2023] Harnessing Discrete Representations For Continual Reinforcement Learning
+   score=0.947830
+   Reinforcement learning (RL) agents make decisions using nothing but observations from the environment, and consequently, heavily rely on the representations of those observations. Though some recent breakthroughs have u…
+3. [cs.LG, 2023] Adaptive Policy Learning for Offline-to-Online Reinforcement Learning
+   score=0.942568
+   Conventional reinforcement learning (RL) needs an environment to collect fresh data, which is impractical when online interactions are costly. Offline RL provides an alternative solution by directly learning from the pr…
+4. [cs.LG, 2023] Policy Regularization with Dataset Constraint for Offline Reinforcement Learning
+   score=0.941784
+   We consider the problem of learning the best possible policy from a fixed dataset, known as offline Reinforcement Learning (RL). A common taxonomy of existing offline RL works is policy regularization, which typically c…
+5. [cs.LG, 2022] Reinforcement Learning Agent Design and Optimization with Bandwidth Allocation Model
+   score=0.940283
+   Reinforcement learning (RL) is currently used in various real-life applications. RL-based solutions have the potential to generically address problems, including the ones that are difficult to solve with heuristics and…
+
+Запит: statistical methods for learning from data
+Фільтр B: year < 2015, будь-яка категорія
+
+--- 3.2B Старі статті ---
+1. [stat.ML, 2014] Understanding Random Forests: From Theory to Practice
+   score=0.930186
+   Data analysis and machine learning have become an integrative part of the modern scientific methodology, offering automated procedures for the prediction of a phenomenon based on past observations, unraveling underlying…
+2. [math.PR, 2011] On $\varphi$-families of probability distributions
+   score=0.909366
+   We generalize the exponential family of probability distributions. In our approach, the exponential function is replaced by a $\varphi$-function, resulting in a $\varphi$-family of probability distributions. We show how…
+3. [math.ST, 2010] Partially linear models on Riemannian manifolds
+   score=0.908127
+   In partially linear models the dependence of the response y on (x^T,t) is modeled through the relationship y=\x^T \beta+g(t)+\epsilon where \epsilon is independent of (x^T,t). In this paper, estimators of \beta and g ar…
+4. [stat.ML, 2013] High-dimensional learning of linear causal networks via inverse covariance estimation
+   score=0.906239
+   We establish a new framework for statistical estimation of directed acyclic graphs (DAGs) when data are generated from a linear, possibly non-Gaussian structural equation model. Our framework consists of two parts: (1)…
+5. [stat.ME, 2008] Gaussian Processes and Limiting Linear Models
+   score=0.905562
+   Gaussian processes retain the linear model either as a special case, or in the limit. We show how this relationship can be exploited when the data are at least partially linear. However from the perspective of the Bayes…
+
+Порівняння фільтрів: A звужує кандидатів одночасно за часом і cs.LG; B залишає тематичне ранжування, але відсікає всі публікації 2015+.
+
+--- 3.3 Локальний cosine ---
+1. [cs.CV, 2021] Flexible Compositional Learning of Structured Visual Concepts
+   cosine=0.908140
+   Humans are highly efficient learners, with the ability to grasp the meaning of a new concept from just a few examples. Unlike popular computer vision systems, humans can flexibly leverage the compositional structure of…
+2. [cs.CV, 2024] Allowing humans to interactively guide machines where to look does not always improve human-AI team's classification accuracy
+   cosine=0.901221
+   Via thousands of papers in Explainable AI (XAI), attention maps \cite{vaswani2017attention} and feature importance maps \cite{bansal2020sam} have been established as a common means for finding how important each input f…
+3. [cs.LG, 2026] Can VLMs Reason Robustly? A Neuro-Symbolic Investigation
+   cosine=0.899617
+   Vision-Language Models (VLMs) have been applied to a wide range of reasoning tasks, yet it remains unclear whether they can reason robustly under distribution shifts. In this paper, we study covariate shifts in which th…
+4. [cs.CV, 2013] Neural perceptual model to global-local vision for recognition of the logical structure of administrative documents
+   cosine=0.898298
+   This paper gives the definition of Transparent Neural Network "TNN" for the simulation of the globallocal vision and its application to the segmentation of administrative document image. We have developed and have adapt…
+5. [cs.LG, 2025] Can machines think efficiently?
+   cosine=0.896771
+   The Turing Test is no longer adequate for distinguishing human and machine intelligence. With advanced artificial intelligence systems already passing the original Turing Test and contributing to serious ethical and env…
+
+--- 3.3 Локальний dot product ---
+1. [cs.CV, 2021] Flexible Compositional Learning of Structured Visual Concepts
+   dot=0.908139
+   Humans are highly efficient learners, with the ability to grasp the meaning of a new concept from just a few examples. Unlike popular computer vision systems, humans can flexibly leverage the compositional structure of…
+2. [cs.CV, 2024] Allowing humans to interactively guide machines where to look does not always improve human-AI team's classification accuracy
+   dot=0.901221
+   Via thousands of papers in Explainable AI (XAI), attention maps \cite{vaswani2017attention} and feature importance maps \cite{bansal2020sam} have been established as a common means for finding how important each input f…
+3. [cs.LG, 2026] Can VLMs Reason Robustly? A Neuro-Symbolic Investigation
+   dot=0.899617
+   Vision-Language Models (VLMs) have been applied to a wide range of reasoning tasks, yet it remains unclear whether they can reason robustly under distribution shifts. In this paper, we study covariate shifts in which th…
+4. [cs.CV, 2013] Neural perceptual model to global-local vision for recognition of the logical structure of administrative documents
+   dot=0.898298
+   This paper gives the definition of Transparent Neural Network "TNN" for the simulation of the globallocal vision and its application to the segmentation of administrative document image. We have developed and have adapt…
+5. [cs.LG, 2025] Can machines think efficiently?
+   dot=0.896770
+   The Turing Test is no longer adequate for distinguishing human and machine intelligence. With advanced artificial intelligence systems already passing the original Turing Test and contributing to serious ethical and env…
+
+--- 3.3 Локальна L2 distance ---
+1. [cs.CV, 2021] Flexible Compositional Learning of Structured Visual Concepts
+   distance=0.428627
+   Humans are highly efficient learners, with the ability to grasp the meaning of a new concept from just a few examples. Unlike popular computer vision systems, humans can flexibly leverage the compositional structure of…
+2. [cs.CV, 2024] Allowing humans to interactively guide machines where to look does not always improve human-AI team's classification accuracy
+   distance=0.444474
+   Via thousands of papers in Explainable AI (XAI), attention maps \cite{vaswani2017attention} and feature importance maps \cite{bansal2020sam} have been established as a common means for finding how important each input f…
+3. [cs.LG, 2026] Can VLMs Reason Robustly? A Neuro-Symbolic Investigation
+   distance=0.448068
+   Vision-Language Models (VLMs) have been applied to a wide range of reasoning tasks, yet it remains unclear whether they can reason robustly under distribution shifts. In this paper, we study covariate shifts in which th…
+4. [cs.CV, 2013] Neural perceptual model to global-local vision for recognition of the logical structure of administrative documents
+   distance=0.451003
+   This paper gives the definition of Transparent Neural Network "TNN" for the simulation of the globallocal vision and its application to the segmentation of administrative document image. We have developed and have adapt…
+5. [cs.LG, 2025] Can machines think efficiently?
+   distance=0.454378
+   The Turing Test is no longer adequate for distinguishing human and machine intelligence. With advanced artificial intelligence systems already passing the original Turing Test and contributing to serious ethical and env…
+
+Cosine top-5 == dot top-5: True
+Cosine top-5 == L2 top-5: True
+max|cosine-dot|: 0.00000018

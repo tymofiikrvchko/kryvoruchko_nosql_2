@@ -1,0 +1,28 @@
+# Secrets and credentials
+.env
+.env.*
+!.env.example
+kaggle.json
+.kaggle/
+
+# Generated datasets and vectors
+arxiv-metadata-oai-snapshot.json
+arxiv.zip
+data/*
+!data/.gitkeep
+embeddings/*
+!embeddings/.gitkeep
+
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+
+# Submission archives and OS/editor files
+*.zip
+.DS_Store
+.idea/
+.vscode/

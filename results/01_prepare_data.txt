@@ -1,0 +1,61 @@
+Стратегія вибірки: reservoir; seed=42
+Прочитано рядків: 3,134,984
+Валідних записів у джерелі: 3,134,984
+Завантажено статей: 10,000
+
+Розподіл за категоріями (топ-10):
+category
+cs.CV                499
+hep-ph               495
+cs.LG                470
+quant-ph             428
+hep-th               391
+astro-ph             293
+cs.CL                290
+cond-mat.mtrl-sci    254
+gr-qc                223
+cond-mat.mes-hall    212
+
+Розподіл за роками:
+year
+1991      1
+1992      9
+1993     32
+1994     29
+1995     47
+1996     47
+1997     59
+1998     93
+1999     97
+2000     91
+2001    109
+2002    121
+2003    130
+2004    133
+2005    148
+2006    154
+2007    197
+2008    179
+2009    190
+2010    230
+2011    262
+2012    258
+2013    271
+2014    316
+2015    333
+2016    354
+2017    431
+2018    461
+2019    448
+2020    561
+2021    601
+2022    580
+2023    633
+2024    792
+2025    931
+2026    672
+
+Приклад запису:
+{'id': '0704.0071', 'title': 'Pairwise comparisons of typological profiles (of languages)', 'abstract': 'No abstract given; compares pairs of languages from World Atlas of Language Structures.', 'authors': 'Wichmann S., Holman E. W.', 'year': 2007, 'category': 'physics.soc-ph'}
+
+Збережено в data/arxiv_subset.parquet

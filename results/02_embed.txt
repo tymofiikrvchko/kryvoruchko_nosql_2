@@ -1,0 +1,18 @@
+Безпечний режим: device=mps:0, batch_size=1, cpu_threads=2.
+Token audit (limit=512): over_limit=63, discarded_tokens=3771, max_tokens=871, worst_arxiv_id=2608.11818
+SPECTER2: 100% | 10000/10000 | 05:21 | 31.07 текст/s
+Модель: allenai/specter2_base
+Pooling: CLS; normalize_embeddings=True
+Пристрій: mps:0
+Оброблено текстів: 10,000
+Форма ембеддингів: (10000, 768)
+Розмірність: 768
+Норма першого ембеддингу: 1.000000
+Збережено в embeddings/embeddings.npy
+
+Незалежна перевірка:
+shape=(10000, 768), dtype=float32, finite=True
+norm_min=0.99999982, norm_max=1.00000012, norm_mean=1.00000000
+ordered_arxiv_id_sha256=305b9e8d315ccaaedffefbbc28a22f39f3478ff4ba4c1b7671ab8d01492460fd
+corpus_sha256=966982e70b4ffa04304810a59a4dd7bae103b9ab090fb4d46675e06661083698
+embeddings_npy_sha256=daa47a649e107501968e6b0f192d8d18da82273e69f0df354620b6912aee147b

@@ -1,0 +1,130 @@
+BM25 fields: title + abstract + authors
+
+================================================================================
+QUERY: BERT fine-tuning
+================================================================================
+
+--- BM25 top-5 ---
+1. bm25=23.006152 | [cs.CL, 2024] Question answering system of bridge design specification based on large language model
+   authors: Zhang Leye, Tian Xiangxiang, Zhang Hongjun
+2. bm25=21.194609 | [cs.CL, 2021] Fine-Tuning Transformers for Identifying Self-Reporting Potential Cases and Symptoms of COVID-19 in Tweets
+   authors: Fleming Max, Dondeti Priyanka, Dreisbach Caitlin N., Poliak Adam
+3. bm25=17.930112 | [cs.CL, 2022] Z-BERT-A: a zero-shot Pipeline for Unknown Intent detection
+   authors: Comi Daniele, Christofidellis Dimitrios, Piazza Pier Francesco, Manica Matteo
+4. bm25=17.199311 | [cs.CL, 2020] BinaryBERT: Pushing the Limit of BERT Quantization
+   authors: Bai Haoli, Zhang Wei, Hou Lu, Shang Lifeng, Jin Jing, Jiang Xin, Liu Qun, Lyu Michael, King Irwin
+5. bm25=16.316493 | [cs.CL, 2024] Crowdsourcing with Enhanced Data Quality Assurance: An Efficient Approach to Mitigate Resource Scarcity Challenges in Training Large Language Models for Healthcare
+   authors: Barai P., Leroy G., Bisht P., Rothman J. M., Lee S., Andrews J., Rice S. A., Ahmed A.
+
+--- Vector top-5 ---
+1. cosine=0.932328 | [cs.LG, 2023] Human-Inspired Framework to Accelerate Reinforcement Learning
+   authors: Beikmohammadi Ali, Magnússon Sindri
+2. cosine=0.929257 | [cs.LG, 2025] Stabilizing Policy Gradient Methods via Reward Profiling
+   authors: Ahmed Shihab, Bergou El Houcine, Dutta Aritra, Wang Yue
+3. cosine=0.927022 | [cs.LG, 2026] Constraint-Anchored Attribution: Feasibility-Certified Counterfactuals and Bonferroni-PAC Sufficient Subsets for Neural CO Policies
+   authors: Lafifi Sohaib
+4. cosine=0.925703 | [cs.DS, 2025] With a Little Help From My Friends: Exploiting Probability Distribution Advice in Algorithm Design
+   authors: Canonne Clément L., Chen Kenny, Mestre Julián
+5. cosine=0.925551 | [cs.LG, 2024] Exploiting Structure in Offline Multi-Agent RL: The Benefits of Low Interaction Rank
+   authors: Zhan Wenhao, Fujimoto Scott, Zhu Zheqing, Lee Jason D., Jiang Daniel R., Efroni Yonathan
+
+--- Hybrid RRF top-5 ---
+1. rrf=0.016393 | [cs.LG, 2023] Human-Inspired Framework to Accelerate Reinforcement Learning
+   authors: Beikmohammadi Ali, Magnússon Sindri
+2. rrf=0.016393 | [cs.CL, 2024] Question answering system of bridge design specification based on large language model
+   authors: Zhang Leye, Tian Xiangxiang, Zhang Hongjun
+3. rrf=0.016129 | [cs.CL, 2021] Fine-Tuning Transformers for Identifying Self-Reporting Potential Cases and Symptoms of COVID-19 in Tweets
+   authors: Fleming Max, Dondeti Priyanka, Dreisbach Caitlin N., Poliak Adam
+4. rrf=0.016129 | [cs.LG, 2025] Stabilizing Policy Gradient Methods via Reward Profiling
+   authors: Ahmed Shihab, Bergou El Houcine, Dutta Aritra, Wang Yue
+5. rrf=0.015873 | [cs.CL, 2022] Z-BERT-A: a zero-shot Pipeline for Unknown Intent detection
+   authors: Comi Daniele, Christofidellis Dimitrios, Piazza Pier Francesco, Manica Matteo
+Hybrid-only відносно обох окремих top-5: []
+RRF k=1 ids:  ['paper_5725', 'paper_6762', 'paper_4600', 'paper_7878', 'paper_5387']
+RRF k=60 ids: ['paper_5725', 'paper_6762', 'paper_4600', 'paper_7878', 'paper_5387']
+
+================================================================================
+QUERY: Yann LeCun convolutional networks
+================================================================================
+
+--- BM25 top-5 ---
+1. bm25=30.220930 | [cs.CV, 2012] Convolutional Neural Networks Applied to House Numbers Digit Classification
+   authors: Sermanet Pierre, Chintala Soumith, LeCun Yann
+2. bm25=12.735841 | [cs.CV, 2020] Computational optimization of convolutional neural networks using separated filters architecture
+   authors: Limonova Elena, Sheshkus Alexander, Nikolaev Dmitry
+3. bm25=12.471138 | [cs.CV, 2023] Spatial Bias for Attention-free Non-local Neural Networks
+   authors: Go Junhyung, Ryu Jongbin
+4. bm25=11.978893 | [cs.LG, 2022] Dual Convexified Convolutional Neural Networks
+   authors: Bai Site, Ke Chuyang, Honorio Jean
+5. bm25=10.901666 | [cs.CV, 2019] Comb Convolution for Efficient Convolutional Architecture
+   authors: Li Dandan, Zhou Yuan, Huo Shuwei, Kung Sun-Yuan
+
+--- Vector top-5 ---
+1. cosine=0.940667 | [cs.LG, 2018] Competitive Learning Enriches Learning Representation and Accelerates the Fine-tuning of CNNs
+   authors: Shinozaki Takashi
+2. cosine=0.934295 | [cs.CV, 2020] Neural Architecture Search for Lightweight Non-Local Networks
+   authors: Li Yingwei, Jin Xiaojie, Mei Jieru, Lian Xiaochen, Yang Linjie, Xie Cihang, Yu Qihang, Zhou Yuyin, Bai Song, Yuille Alan
+3. cosine=0.932961 | [cs.LG, 2022] Deep Learning and Artificial General Intelligence: Still a Long Way to Go
+   authors: Świechowski Maciej
+4. cosine=0.932712 | [cs.LG, 2016] Weight Normalization: A Simple Reparameterization to Accelerate Training of Deep Neural Networks
+   authors: Salimans Tim, Kingma Diederik P.
+5. cosine=0.932347 | [cs.LG, 2020] Review and Comparison of Commonly Used Activation Functions for Deep Neural Networks
+   authors: Szandała Tomasz
+
+--- Hybrid RRF top-5 ---
+1. rrf=0.030679 | [cs.LG, 2018] Competitive Learning Enriches Learning Representation and Accelerates the Fine-tuning of CNNs
+   authors: Shinozaki Takashi
+2. rrf=0.016393 | [cs.CV, 2012] Convolutional Neural Networks Applied to House Numbers Digit Classification
+   authors: Sermanet Pierre, Chintala Soumith, LeCun Yann
+3. rrf=0.016129 | [cs.CV, 2020] Computational optimization of convolutional neural networks using separated filters architecture
+   authors: Limonova Elena, Sheshkus Alexander, Nikolaev Dmitry
+4. rrf=0.016129 | [cs.CV, 2020] Neural Architecture Search for Lightweight Non-Local Networks
+   authors: Li Yingwei, Jin Xiaojie, Mei Jieru, Lian Xiaochen, Yang Linjie, Xie Cihang, Yu Qihang, Zhou Yuyin, Bai Song, Yuille Alan
+5. rrf=0.015873 | [cs.LG, 2022] Deep Learning and Artificial General Intelligence: Still a Long Way to Go
+   authors: Świechowski Maciej
+Hybrid-only відносно обох окремих top-5: []
+RRF k=1 ids:  ['paper_3130', 'paper_1085', 'paper_3949', 'paper_4019', 'paper_5175']
+RRF k=60 ids: ['paper_3130', 'paper_1085', 'paper_3949', 'paper_4019', 'paper_5175']
+
+================================================================================
+QUERY: making computers understand human emotions from text
+================================================================================
+
+--- BM25 top-5 ---
+1. bm25=20.271028 | [cs.CL, 2024] DepressionEmo: A novel dataset for multilabel classification of depression emotions
+   authors: Rahman Abu Bakar Siddiqur, Ta Hoang-Thang, Najjar Lotfollah, Azadmanesh Azad, Gönül Ali Saffet
+2. bm25=19.052582 | [cs.CL, 2018] Deep learning for affective computing: text-based emotion recognition in decision support
+   authors: Kratzwald Bernhard, Ilic Suzana, Kraus Mathias, Feuerriegel Stefan, Prendinger Helmut
+3. bm25=14.424724 | [cs.CL, 2022] Emoji-based Fine-grained Attention Network for Sentiment Analysis in the Microblog Comments
+   authors: Yang Deng, Kejian Liu, Cheng Yang, Yuanyuan Feng, Weihao Li
+4. bm25=14.092423 | [eess.AS, 2020] Embedded Emotions -- A Data Driven Approach to Learn Transferable Feature Representations from Raw Speech Input for Emotion Recognition
+   authors: Schiller Dominik, Mertes Silvan, André Elisabeth
+5. bm25=13.050732 | [cs.RO, 2018] Efficient and Trustworthy Social Navigation Via Explicit and Implicit Robot-Human Communication
+   authors: Che Yuhang, Okamura Allison M., Sadigh Dorsa
+
+--- Vector top-5 ---
+1. cosine=0.944023 | [cs.CL, 2018] Deep learning for affective computing: text-based emotion recognition in decision support
+   authors: Kratzwald Bernhard, Ilic Suzana, Kraus Mathias, Feuerriegel Stefan, Prendinger Helmut
+2. cosine=0.941576 | [eess.AS, 2020] Embedded Emotions -- A Data Driven Approach to Learn Transferable Feature Representations from Raw Speech Input for Emotion Recognition
+   authors: Schiller Dominik, Mertes Silvan, André Elisabeth
+3. cosine=0.932455 | [cs.CL, 2024] UniMEEC: Towards Unified Multimodal Emotion Recognition and Emotion Cause
+   authors: Hu Guimin, Zhu Zhihong, Hershcovich Daniel, Hu Lijie, Seifi Hasti, Xie Jiayuan
+4. cosine=0.922544 | [cs.HC, 2021] Arthur: a new ECA that uses Memory to improve Communication
+   authors: Knob Paulo, Dias Willian S., Kuniechick Natanael, Moraes Joao, Musse Soraia Raupp
+5. cosine=0.920596 | [cs.CL, 2024] DepressionEmo: A novel dataset for multilabel classification of depression emotions
+   authors: Rahman Abu Bakar Siddiqur, Ta Hoang-Thang, Najjar Lotfollah, Azadmanesh Azad, Gönül Ali Saffet
+
+--- Hybrid RRF top-5 ---
+1. rrf=0.032522 | [cs.CL, 2018] Deep learning for affective computing: text-based emotion recognition in decision support
+   authors: Kratzwald Bernhard, Ilic Suzana, Kraus Mathias, Feuerriegel Stefan, Prendinger Helmut
+2. rrf=0.031778 | [cs.CL, 2024] DepressionEmo: A novel dataset for multilabel classification of depression emotions
+   authors: Rahman Abu Bakar Siddiqur, Ta Hoang-Thang, Najjar Lotfollah, Azadmanesh Azad, Gönül Ali Saffet
+3. rrf=0.031754 | [eess.AS, 2020] Embedded Emotions -- A Data Driven Approach to Learn Transferable Feature Representations from Raw Speech Input for Emotion Recognition
+   authors: Schiller Dominik, Mertes Silvan, André Elisabeth
+4. rrf=0.029857 | [cs.CV, 2020] Continuous Emotion Recognition via Deep Convolutional Autoencoder and Support Vector Regressor
+   authors: Allognon Sevegni Odilon Clement, Koerich Alessandro L., Britto Alceu de S.
+5. rrf=0.015873 | [cs.CL, 2022] Emoji-based Fine-grained Attention Network for Sentiment Analysis in the Microblog Comments
+   authors: Yang Deng, Kejian Liu, Cheng Yang, Yuanyuan Feng, Weihao Li
+Hybrid-only відносно обох окремих top-5: ['paper_3925']
+RRF k=1 ids:  ['paper_3068', 'paper_6271', 'paper_4303', 'paper_3925', 'paper_5315']
+RRF k=60 ids: ['paper_3068', 'paper_6271', 'paper_4303', 'paper_3925', 'paper_5315']

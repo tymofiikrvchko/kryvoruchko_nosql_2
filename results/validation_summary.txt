@@ -1,0 +1,29 @@
+Локальна перевірка
+==================
+Parquet shape: (10000, 6)
+Unique arXiv IDs: 10000
+Null values: 0
+Authors: complete parsed lists preserved; empty=0; max authors in one record=1265
+Year range: 1991..2026
+Recent cs.LG records (2022+): 326
+
+Embeddings shape: (10000, 768)
+Embeddings dtype: float32
+All values finite: True
+Norm range: 0.99999982..1.00000012
+Tokenizer limit audit: 63 over 512; 3771 discarded; max=871; worst=2608.11818
+Ordered arXiv ID SHA-256: 305b9e8d315ccaaedffefbbc28a22f39f3478ff4ba4c1b7671ab8d01492460fd
+Full corpus SHA-256: 966982e70b4ffa04304810a59a4dd7bae103b9ab090fb4d46675e06661083698
+embeddings.npy SHA-256: daa47a649e107501968e6b0f192d8d18da82273e69f0df354620b6912aee147b
+
+Pinecone
+========
+arxiv-papers: dimension=768, metric=cosine, ready=True, coursework-papers=10000
+arxiv-chunks-fixed: dimension=768, metric=cosine, ready=True, coursework-chunks=90
+arxiv-chunks-semantic: dimension=768, metric=cosine, ready=True, coursework-chunks=90
+
+Code checks
+===========
+pip check: No broken requirements found.
+Python compilation: OK
+Unit tests: 11 passed

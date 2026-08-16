@@ -1,0 +1,85 @@
+Обрано найдовших статей: 30
+Діапазон довжини abstract: 301..365 слів
+Fixed chunks: 90 (size=150, overlap=30)
+Sentence-aware chunks: 90 (max=150)
+Приклад fixed: We test the effect of assumptions about stellar motion on the behavior of gravitational instabilities in protoplanetary disks around solar-type stars by performing two simulations that are identical in all respects except the treatment of the star. In one simulation, the star is assumed to remain f…
+Приклад sentence-aware: We test the effect of assumptions about stellar motion on the behavior of gravitational instabilities in protoplanetary disks around solar-type stars by performing two simulations that are identical in all respects except the treatment of the star. In one simulation, the star is assumed to remain f…
+Безпечний режим: device=mps:0, embedding_batch_size=1, cpu_threads=2
+Batches:   0%|          | 0/90 [00:00<?, ?it/s]Batches:   1%|          | 1/90 [00:00<00:19,  4.48it/s]Batches:   4%|▍         | 4/90 [00:00<00:06, 12.95it/s]Batches:   8%|▊         | 7/90 [00:00<00:04, 17.13it/s]Batches:  11%|█         | 10/90 [00:00<00:03, 20.28it/s]Batches:  14%|█▍        | 13/90 [00:00<00:03, 21.97it/s]Batches:  18%|█▊        | 16/90 [00:00<00:03, 21.69it/s]Batches:  21%|██        | 19/90 [00:00<00:03, 22.66it/s]Batches:  26%|██▌       | 23/90 [00:01<00:02, 25.61it/s]Batches:  29%|██▉       | 26/90 [00:01<00:02, 26.00it/s]Batches:  33%|███▎      | 30/90 [00:01<00:02, 27.53it/s]Batches:  37%|███▋      | 33/90 [00:01<00:02, 26.74it/s]Batches:  40%|████      | 36/90 [00:01<00:02, 26.93it/s]Batches:  43%|████▎     | 39/90 [00:01<00:01, 26.41it/s]Batches:  47%|████▋     | 42/90 [00:01<00:01, 25.49it/s]Batches:  51%|█████     | 46/90 [00:01<00:01, 26.69it/s]Batches:  54%|█████▍    | 49/90 [00:02<00:01, 26.26it/s]Batches:  58%|█████▊    | 52/90 [00:02<00:01, 25.79it/s]Batches:  61%|██████    | 55/90 [00:02<00:01, 25.86it/s]Batches:  64%|██████▍   | 58/90 [00:02<00:01, 25.03it/s]Batches:  69%|██████▉   | 62/90 [00:02<00:01, 27.06it/s]Batches:  73%|███████▎  | 66/90 [00:02<00:00, 28.24it/s]Batches:  78%|███████▊  | 70/90 [00:02<00:00, 28.83it/s]Batches:  82%|████████▏ | 74/90 [00:02<00:00, 30.90it/s]Batches:  87%|████████▋ | 78/90 [00:03<00:00, 28.74it/s]Batches:  91%|█████████ | 82/90 [00:03<00:00, 29.50it/s]Batches:  94%|█████████▍| 85/90 [00:03<00:00, 28.95it/s]Batches:  98%|█████████▊| 88/90 [00:03<00:00, 29.12it/s]Batches: 100%|██████████| 90/90 [00:03<00:00, 25.63it/s]
+Batches:   0%|          | 0/90 [00:00<?, ?it/s]Batches:   2%|▏         | 2/90 [00:00<00:04, 19.85it/s]Batches:   6%|▌         | 5/90 [00:00<00:03, 22.28it/s]Batches:  10%|█         | 9/90 [00:00<00:03, 26.11it/s]Batches:  13%|█▎        | 12/90 [00:00<00:02, 26.30it/s]Batches:  18%|█▊        | 16/90 [00:00<00:02, 29.26it/s]Batches:  21%|██        | 19/90 [00:00<00:02, 29.14it/s]Batches:  26%|██▌       | 23/90 [00:00<00:02, 29.93it/s]Batches:  30%|███       | 27/90 [00:00<00:02, 29.36it/s]Batches:  33%|███▎      | 30/90 [00:01<00:02, 28.88it/s]Batches:  38%|███▊      | 34/90 [00:01<00:01, 30.51it/s]Batches:  42%|████▏     | 38/90 [00:01<00:01, 29.92it/s]Batches:  46%|████▌     | 41/90 [00:01<00:01, 28.49it/s]Batches:  50%|█████     | 45/90 [00:01<00:01, 29.81it/s]Batches:  54%|█████▍    | 49/90 [00:01<00:01, 30.76it/s]Batches:  59%|█████▉    | 53/90 [00:01<00:01, 32.09it/s]Batches:  63%|██████▎   | 57/90 [00:01<00:01, 32.28it/s]Batches:  68%|██████▊   | 61/90 [00:02<00:00, 32.08it/s]Batches:  72%|███████▏  | 65/90 [00:02<00:00, 31.37it/s]Batches:  77%|███████▋  | 69/90 [00:02<00:00, 33.52it/s]Batches:  81%|████████  | 73/90 [00:02<00:00, 34.94it/s]Batches:  86%|████████▌ | 77/90 [00:02<00:00, 33.31it/s]Batches:  90%|█████████ | 81/90 [00:02<00:00, 30.56it/s]Batches:  94%|█████████▍| 85/90 [00:02<00:00, 31.07it/s]Batches:  99%|█████████▉| 89/90 [00:02<00:00, 31.09it/s]Batches: 100%|██████████| 90/90 [00:02<00:00, 30.31it/s]
+Upsert fixed:   0%|          | 0/1 [00:00<?, ? batch/s]Upsert fixed: 100%|██████████| 1/1 [00:00<00:00,  1.69 batch/s]Upsert fixed: 100%|██████████| 1/1 [00:00<00:00,  1.68 batch/s]
+fixed: завантажено 90 чанків
+Upsert semantic:   0%|          | 0/1 [00:00<?, ? batch/s]Upsert semantic: 100%|██████████| 1/1 [00:00<00:00,  1.98 batch/s]Upsert semantic: 100%|██████████| 1/1 [00:00<00:00,  1.98 batch/s]
+semantic: завантажено 90 чанків
+
+--- Fixed-size; query='neural network architectures for image recognition' ---
+1. score=0.899744 | AffWild Net and Aff-Wild Database | chunk=1
+   So, they introduce unpredictable situations in the images, that have to be modeled. The purpose of this project is to study the previous work that was done for the "in the wild" emotions recognition concept, design a new dataset which has as a standard the "A…
+2. score=0.894074 | AffWild Net and Aff-Wild Database | chunk=2
+   That is a Regression GAN which can execute unsupervised and supervised learning at the same time. More specifically, it keeps the main functionality of GANs, which is to produce fake images that look as good as the real ones, while it can also predict valence…
+3. score=0.892305 | Analysing high resolution digital Mars images using machine learning | chunk=1
+   mission. Out of these, 37 images were identified with smaller ice patches, which were distinguishable by their brightness, colour and strong connection to local topographic shading. In this study, a convolutional neural network (CNN) is applied to find furthe…
+4. score=0.886851 | Analysing high resolution digital Mars images using machine learning | chunk=0
+   The search for ephemeral liquid water on Mars is an ongoing activity. After the recession of the seasonal polar ice cap on Mars, small water ice patches may be left behind in shady places due to the low thermal conductivity of the Martian surface and atmosphe…
+5. score=0.877977 | AffWild Net and Aff-Wild Database | chunk=0
+   Emotions recognition is the task of recognizing people's emotions. Usually it is achieved by analyzing expression of peoples faces. There are two ways for representing emotions: The categorical approach and the dimensional approach by using valence and arousa…
+
+--- Sentence-aware; query='neural network architectures for image recognition' ---
+1. score=0.896745 | AffWild Net and Aff-Wild Database | chunk=1
+   The purpose of this project is to study the previous work that was done for the "in the wild" emotions recognition concept, design a new dataset which has as a standard the "Aff-wild" database, implement new deep learning models and evaluate the results. Firs…
+2. score=0.894497 | AffWild Net and Aff-Wild Database | chunk=2
+   More specifically, it keeps the main functionality of GANs, which is to produce fake images that look as good as the real ones, while it can also predict valence and arousal values for both real and fake images. Finally, the database created earlier is applie…
+3. score=0.892226 | Analysing high resolution digital Mars images using machine learning | chunk=1
+   In this study, a convolutional neural network (CNN) is applied to find further images with potential water ice patches in the latitude band between -40{\deg} and -60{\deg}, where the seasonal retreat of the polar ice cap happens. Previously analysed HiRISE im…
+4. score=0.887300 | Analysing high resolution digital Mars images using machine learning | chunk=0
+   The search for ephemeral liquid water on Mars is an ongoing activity. After the recession of the seasonal polar ice cap on Mars, small water ice patches may be left behind in shady places due to the low thermal conductivity of the Martian surface and atmosphe…
+5. score=0.878723 | AffWild Net and Aff-Wild Database | chunk=0
+   Emotions recognition is the task of recognizing people's emotions. Usually it is achieved by analyzing expression of peoples faces. There are two ways for representing emotions: The categorical approach and the dimensional approach by using valence and arousa…
+
+--- Fixed-size; query='quantum field theory and particle interactions' ---
+1. score=0.862582 | ROOT - A C++ Framework for Petabyte Data Storage, Statistical Analysis and Visualization | chunk=0
+   ROOT is an object-oriented C++ framework conceived in the high-energy physics (HEP) community, designed for storing and analyzing petabytes of data in an efficient way. Any instance of a C++ class can be stored into a ROOT file in a machine-independent compre…
+2. score=0.852370 | Massive stellar triples on the edge: A numerical study of the evolution and final outcomes of destabilized massive triples | chunk=0
+   Massive stars reside predominantly in triples or higher-order multiples. Their lives can be significantly affected by three-body interactions, making it an important area of study in the context of massive star evolution. In this study we provide a statistica…
+3. score=0.851244 | ROOT - A C++ Framework for Petabyte Data Storage, Statistical Analysis and Visualization | chunk=2
+   at full compiled speed over large data sets, using on-the-fly compilation, or by creating a stand-alone batch program. Finally, if processing farms are available, the user can reduce the execution time of intrinsically parallel tasks - e.g. data mining in HEP…
+4. score=0.845586 | Vector space of DNA genomic sequences on a Genetic Code Galois Field | chunk=2
+   possible DNA sequence alignments of length N are included. Here the "classical gap" produced by alignment algorithms corresponds to the neutral element "O". It is verified that the homologous (generalized) recombination between two homologous DNA duplexes inv…
+5. score=0.844426 | Vector space of DNA genomic sequences on a Genetic Code Galois Field | chunk=0
+   A new N-dimensional vector space of DNA sequences over the Galois field of the 64 codons (GF(64)) was recently presented. Now, in order to include deletions and insertions (indel mutations), we have defined a new Galois field over the set of elements X1X2X3 (…
+
+--- Sentence-aware; query='quantum field theory and particle interactions' ---
+1. score=0.863871 | ROOT - A C++ Framework for Petabyte Data Storage, Statistical Analysis and Visualization | chunk=0
+   ROOT is an object-oriented C++ framework conceived in the high-energy physics (HEP) community, designed for storing and analyzing petabytes of data in an efficient way. Any instance of a C++ class can be stored into a ROOT file in a machine-independent compre…
+2. score=0.858180 | Vector space of DNA genomic sequences on a Genetic Code Galois Field | chunk=2
+   It is verified that the homologous (generalized) recombination between two homologous DNA duplexes involving a reciprocal exchange of DNA sequences -e.g. between two chromosomes that carry the same genetic loci- algebraically corresponds to the action of two…
+3. score=0.849670 | ROOT - A C++ Framework for Petabyte Data Storage, Statistical Analysis and Visualization | chunk=2
+   Finally, if processing farms are available, the user can reduce the execution time of intrinsically parallel tasks - e.g. data mining in HEP - by using PROOF, which will take care of optimally distributing the work over the available resources in a transparen…
+4. score=0.848914 | Massive stellar triples on the edge: A numerical study of the evolution and final outcomes of destabilized massive triples | chunk=0
+   Massive stars reside predominantly in triples or higher-order multiples. Their lives can be significantly affected by three-body interactions, making it an important area of study in the context of massive star evolution. In this study we provide a statistica…
+5. score=0.848660 | First Families of Regular Polygons and their Mutations | chunk=1
+   When the outer-billiards map Tau is introduced in Section 4, this shared edge will form an barrier to the dynamics so S[k] and S[k'] will be on opposite sides of two invariant regions and the shared edge can be extended to form a separatrix between regions wh…
+
+--- Fixed-size; query='methods for optimizing reinforcement learning agents' ---
+1. score=0.848759 | AffWild Net and Aff-Wild Database | chunk=2
+   That is a Regression GAN which can execute unsupervised and supervised learning at the same time. More specifically, it keeps the main functionality of GANs, which is to produce fake images that look as good as the real ones, while it can also predict valence…
+2. score=0.847706 | A Polynomial Algorithm for Some Relaxed Subset Sum Problems with Real Numbers | chunk=1
+   intersection of balls. For the latter problem we give an original result which allows the characterization of the optimum points as follows: with the centers of the balls and the said fixed point we form a function whom sublevel sets are polytopes. As such we…
+3. score=0.847641 | AffWild Net and Aff-Wild Database | chunk=1
+   So, they introduce unpredictable situations in the images, that have to be modeled. The purpose of this project is to study the previous work that was done for the "in the wild" emotions recognition concept, design a new dataset which has as a standard the "A…
+4. score=0.846911 | ROOT - A C++ Framework for Petabyte Data Storage, Statistical Analysis and Visualization | chunk=1
+   and various methods for performing regression analysis (fitting). In particular, ROOT offers packages for complex data modeling and fitting, as well as multivariate classification based on machine learning techniques. A central piece in these analysis tools a…
+5. score=0.842496 | Enforcing Annual Emission Constraints in Short-Term Operation of Local Energy Systems | chunk=0
+   This paper presents new methods for ensuring that the energy system of a neighborhood that is designed with the objective of being zero emission is actually operated in a way that allows it to reach net zero emissions in its lifetime. This paper highlights th…
+
+--- Sentence-aware; query='methods for optimizing reinforcement learning agents' ---
+1. score=0.848766 | A Polynomial Algorithm for Some Relaxed Subset Sum Problems with Real Numbers | chunk=1
+   For the latter problem we give an original result which allows the characterization of the optimum points as follows: with the centers of the balls and the said fixed point we form a function whom sublevel sets are polytopes. As such we obtain a uni-parameter…
+2. score=0.848212 | A Polynomial Algorithm for Some Relaxed Subset Sum Problems with Real Numbers | chunk=0
+   In this paper we study the subset sum problem with real numbers. Starting from the given problem, we formulate a quadratic maximization problem over a polytope, P, which is eventually written as a distance maximization to a fixed point over the polytope. Next…
+3. score=0.842047 | AffWild Net and Aff-Wild Database | chunk=1
+   The purpose of this project is to study the previous work that was done for the "in the wild" emotions recognition concept, design a new dataset which has as a standard the "Aff-wild" database, implement new deep learning models and evaluate the results. Firs…
+4. score=0.841635 | AffWild Net and Aff-Wild Database | chunk=2
+   More specifically, it keeps the main functionality of GANs, which is to produce fake images that look as good as the real ones, while it can also predict valence and arousal values for both real and fake images. Finally, the database created earlier is applie…
+5. score=0.840543 | Enforcing Annual Emission Constraints in Short-Term Operation of Local Energy Systems | chunk=2
+   We conclude that the best overall strategy is RH-MPC which maintains both the cost and the emission-compensation balance close to the reference case with perfect foresight.
